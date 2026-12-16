@@ -31,21 +31,19 @@
       background-position: 0% 50%;
     }
   }
+  --animate-wiggle: wiggle 1s ease-in-out infinite alternate-reverse;
+  @keyframes wiggle {
+    0% {
+      transform: rotate(-6deg);
+    }
+
+    100% {
+      transform: rotate(6deg);
+    }
+  }
 }
 @layer utilities {
   .toggle-btn {
     @apply [&>div]:rotate-[360deg] [&>div]:bg-transparent [&>div::after]:translate-y-0 [&>div::after]:-rotate-45 [&>div::before]:translate-y-0 [&>div::before]:rotate-45;
   }
 }
-/* @theme {
-  --animate-wiggle: wiggle 1s ease-in-out infinite alternate-reverse;
-  @keyframes wiggle {
-    0% {
-      transform: rotate(-6deg);
-    }
-  
-    100% {
-      transform: rotate(6deg);
-    }
-  }
-} */
